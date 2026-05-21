@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Varsha Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles"></div>
+
+<header>
+    <h1 class="logo">Sri Varsha</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle">🌙</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>I’m <span id="typing"></span></h2>
+    <p>Building futuristic digital experiences.</p>
+    <button onclick="scrollToSection('projects')">Explore Work</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Electronics & Communication student passionate about web development,
+        open source, and creating impactful tech solutions.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skill">
+        <span>HTML/CSS</span>
+        <div class="bar"><div style="width:95%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>JavaScript</span>
+        <div class="bar"><div style="width:85%"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Python</span>
+        <div class="bar"><div style="width:80%"></div></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Password Generator</h3>
+            <p>Advanced CLI password security tool.</p>
+        </div>
+
+        <div class="card">
+            <h3>Enhanced Ecg signal processing in time abd frequency domain using fft</h3>
+            <p>to identify waveform patterns, detect abnormalities, improve diagnosis accuracy</p>
+        </div>
+
+        <div class="card">
+            <h3>Open Source Contributions</h3>
+            <p>NSOC contributor projects.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="timeline">
+    <h2>Achievements</h2>
+    <div>2026 - NSOC Contributor</div>
+    <div>2026 - Full Stack Learner</div>
+    <div>2026 - Portfolio Launch</div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button>Send</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
